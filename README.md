@@ -11,18 +11,62 @@
 
 <table>
   <tr>
-    <td align="center"><img src="assets/screenshots/map.jpg" width="190" alt="The map with wind over the Philippines, the PAR boundary and today's weather for Manila"></td>
-    <td align="center"><img src="assets/screenshots/satellite.jpg" width="190" alt="Live satellite cloud tops with a super typhoon and its track"></td>
-    <td align="center"><img src="assets/screenshots/typhoon.jpg" width="190" alt="Typhoon details: winds, movement, distance from you and areas affected"></td>
+    <td align="center"><img src="assets/screenshots/map.jpg" width="190" alt="The map with moving wind over the Philippines, the PAR boundary, two invests and today's weather for Manila"></td>
+    <td align="center"><img src="assets/screenshots/satellite.jpg" width="190" alt="Live satellite cloud tops over Asia with storm clouds over Mindanao"></td>
+    <td align="center"><img src="assets/screenshots/storm.jpg" width="190" alt="Invest 90S with its storm summary: no direct threat to Manila for now, 3,415 km southwest"></td>
     <td align="center"><img src="assets/screenshots/forecast.jpg" width="190" alt="Today's weather, the next 24 hours and the next 7 days"></td>
   </tr>
   <tr>
     <td align="center"><sub>Wind and the PAR boundary</sub></td>
     <td align="center"><sub>Live satellite</sub></td>
-    <td align="center"><sub>Typhoon tracker</sub></td>
+    <td align="center"><sub>Storm summary</sub></td>
     <td align="center"><sub>Your forecast</sub></td>
   </tr>
 </table>
+
+## Take the tour
+
+<table>
+  <tr>
+    <td align="center"><img src="assets/tour/timeline.webp" width="190" alt="Dragging the timeline through the next two days of the temperature forecast, then Now and play"></td>
+    <td align="center"><img src="assets/tour/layers.webp" width="190" alt="Switching the map from temperature to live satellite, rain radar and back"></td>
+    <td align="center"><img src="assets/tour/storm.webp" width="190" alt="Tapping Invest 90S: the map flies to it and its storm summary opens"></td>
+    <td align="center"><img src="assets/tour/forecast.webp" width="190" alt="Pulling up the forecast: today, the next 24 hours and the next 7 days"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Drag the timeline</sub></td>
+    <td align="center"><sub>Switch the map</sub></td>
+    <td align="center"><sub>Open a storm</sub></td>
+    <td align="center"><sub>Pull up the forecast</sub></td>
+  </tr>
+</table>
+
+<details>
+<summary><b>More screenshots</b></summary>
+<br>
+<table>
+  <tr>
+    <td align="center"><img src="assets/screenshots/splash.jpg" width="190" alt="The splash screen: the LibreForecast logo over the Earth at night with a typhoon"></td>
+    <td align="center"><img src="assets/screenshots/radar.jpg" width="190" alt="Rain radar over the Philippines on a true-colour Earth"></td>
+    <td align="center"><img src="assets/screenshots/temperature.jpg" width="190" alt="The temperature map with its colour legend and the timeline"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Splash</sub></td>
+    <td align="center"><sub>Rain radar</sub></td>
+    <td align="center"><sub>Temperature</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/screenshots/settings.jpg" width="190" alt="Settings: units, map time, animation speed, notifications and Follow my location"></td>
+    <td align="center"><img src="assets/screenshots/alerts.jpg" width="190" alt="Typhoon alerts for each ocean basin, and App update showing version 1.1.1"></td>
+    <td align="center"><img src="assets/screenshots/about.jpg" width="190" alt="The About screen for version 1.1.1"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Settings</sub></td>
+    <td align="center"><sub>Alerts and updates</sub></td>
+    <td align="center"><sub>About</sub></td>
+  </tr>
+</table>
+</details>
 
 ## About
 
