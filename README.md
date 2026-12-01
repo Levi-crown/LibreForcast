@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="LibreForecast: Your Weather, Our Priority. The night side of the Earth from orbit with a satellite passing overhead.">
+  <img src="assets/banner.webp" width="100%" alt="LibreForecast: Your Weather, Our Priority. The night side of the Earth from orbit, with a typhoon turning over the sea east of the Philippines.">
 </p>
 
 <p align="center">
@@ -41,19 +41,25 @@ There is no account to make. No sign-in, no email, no password. Your settings an
 - **Rain radar.** Where it's raining right now, with the last 2 hours to play back.
 - **Forecast maps.** Rain, wind, temperature, humidity and air pressure for the next 48 hours. Every layer has a colour legend.
 - **Overlays.** Moving wind over any layer, fires and heat spots, day and night, place names and borders, and a grid with coordinates.
-- **Timeline.** Play or drag through the forecast hours, radar frames or satellite frames, and jump back to now.
+- **Timeline.** Drag the hours under the needle, or press play, to move through the forecast, the radar or the satellite pictures. "Now" brings you back.
 - **Tap anywhere.** See the weather at any spot on the map, and use it as your location if you want.
 - **Measure.** Measure distance and area right on the map.
 
 **Storms and alerts**
 
 - **Typhoon tracker.** Where a storm has been and where it's going, its cone of uncertainty, the PAR boundary, PAGASA categories, and how far it is from you.
+- **Invests too.** Every tropical system in the world is on the map, from the first "invest" (an area being watched) until it becomes a typhoon. When forecast models have a track for it, you see that too.
+- **Always current.** While the app is open it checks for new storm advisories every 5 minutes, so a new invest or a new position shows up without you doing anything.
+- **Storm summary.** A short summary of what a storm means for your place: no threat, may bring rain or wind, or prepare now, plus when it passes closest, whether it will get stronger, and the chance it enters PAR. It updates with every advisory.
 - **Rain soon?** "Rain likely from 9:45 PM" for where you are, in 15-minute steps.
-- **Alerts.** Weather and typhoon notifications, made on your phone. Turn them off any time in Settings.
+- **Weather heads-ups.** A notification before rain starts where you are, and before thunderstorms, strong gusts, or dangerous heat or cold. No spam: one at a time, a break between them, and none at night except for severe weather.
+- **Follow my location.** Turn it on in Settings and the heads-ups follow you when you travel. It checks your location about every 30 minutes, using little battery.
+- **Alerts.** Typhoon alerts for the ocean basins you pick. Turn any of them off in Settings.
 
 **Your way**
 
 - **Units.** °C or °F. Wind in km/h, m/s, mph, knots or Beaufort. Pressure in hPa, mmHg or inHg. Distance in km, miles or nautical miles. 12 or 24 hours, local time or UTC.
+- **Updates in the app.** Settings tells you when a new version is out, downloads it and opens the installer.
 
 ## Download
 
@@ -78,7 +84,7 @@ Get the newest version from **[Releases](https://github.com/Levi-crown/LibreForc
 | Forecast and place search | [Open-Meteo.com](https://open-meteo.com) (CC BY 4.0) |
 | Satellite and fires | [NASA GIBS](https://www.earthdata.nasa.gov/engage/open-data-services-software/earthdata-developer-portal/gibs-api), from Himawari, GOES and NOAA-20 VIIRS |
 | Rain radar | [RainViewer](https://www.rainviewer.com) |
-| Typhoons | [GDACS](https://www.gdacs.org) (UN and European Commission), with JTWC advisories |
+| Typhoons and invests | [US Navy NRL](https://www.nrlmry.navy.mil) and JTWC, model tracks from [UCAR](https://hurricanes.ral.ucar.edu), and [GDACS](https://www.gdacs.org) (UN and European Commission) |
 | Base map | © [Esri](https://www.esri.com) World Gray Canvas |
 | Town names | [BigDataCloud](https://www.bigdatacloud.com) |
 | Map engine | [MapLibre GL JS](https://maplibre.org) (BSD-3-Clause) |

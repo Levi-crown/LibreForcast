@@ -1,13 +1,13 @@
 # Privacy Policy
 
-**LibreForecast** · Effective: November 25, 2026
+**LibreForecast** · Effective: December 1, 2026
 
 LibreForecast is a free weather app. There is no account to make, no ads and no analytics, and nothing you do in it is sold or shared for marketing. This page lists the little it uses, where that goes, and how to remove it.
 
 ## What the app keeps
 
 - **Your settings and recent places.** Units, clock format, map options and the places you looked up. Kept only on your phone.
-- **Your location.** Only if you allow it, to show the weather where you are. Kept only on your phone.
+- **Your location.** Only if you allow it, to show the weather where you are. If you turn on **Follow my location** in Settings (Android, needs location set to "Allow all the time"), the app also checks where the phone is about every 30 minutes while it is closed, so the weather heads-ups follow you. Kept only on your phone.
 
 There is no LibreForecast server and no copy of any of this anywhere else.
 
@@ -17,12 +17,14 @@ To draw the map and the forecast, the app asks these services for data. Most of 
 
 | Service | What it gets |
 | :--- | :--- |
-| [Open-Meteo](https://open-meteo.com) | The coordinates of the place you are viewing, to send back its forecast. Place search also goes to Open-Meteo. |
-| [BigDataCloud](https://www.bigdatacloud.com) | Your coordinates once per update, to look up the name of the town you are in. |
+| [Open-Meteo](https://open-meteo.com) | The coordinates of the place you are viewing, to send back its forecast. Place search also goes to Open-Meteo. With notifications on, the phone also asks it about every 30 minutes for the next hours at your place, to warn you before rain or storms. |
+| [BigDataCloud](https://www.bigdatacloud.com) | Your coordinates once per update, and after you move if Follow my location is on, to look up the name of the town you are in. |
 | [NASA GIBS](https://www.earthdata.nasa.gov) | Requests for the satellite pictures and fire spots on the map. |
 | [RainViewer](https://www.rainviewer.com) | Requests for the rain radar on the map. |
 | [Esri](https://www.esri.com) | Requests for the base map and place names. |
 | [GDACS](https://www.gdacs.org) | Nothing about you. The app only downloads the typhoon tracks it publishes. |
+| [US Navy NRL](https://www.nrlmry.navy.mil) and [UCAR](https://hurricanes.ral.ucar.edu) | Nothing about you. The app only downloads the storm and invest positions and forecast model tracks they publish. |
+| [GitHub](https://github.com) | Nothing about you. The app asks it whether a new version is out and downloads updates from it. |
 
 Like any website, these services can see your phone's IP address when it asks them for data. Each one handles that under its own privacy policy.
 
@@ -39,7 +41,7 @@ Everything the app downloads travels over HTTPS.
 
 ## Notifications
 
-Weather and typhoon alerts are made on your phone from the forecast. Turning them off in Settings stops them.
+Weather and typhoon alerts, and heads-ups before rain, thunderstorms, strong wind or extreme heat, are made on your phone from the forecast. Turning them off in Settings stops them.
 
 ## Removing your data
 
