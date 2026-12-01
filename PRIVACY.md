@@ -62,5 +62,4 @@ If this policy changes, the new version is published here and ships with the app
 ## Contact
 
 - Telegram: [t.me/hachi0427](https://t.me/hachi0427)
-- Facebook: [facebook.com/chris.benedict.00](https://web.facebook.com/chris.benedict.00)
 - GitHub: [github.com/Levi-crown/LibreForcast](https://github.com/Levi-crown/LibreForcast)

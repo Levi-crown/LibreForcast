@@ -141,7 +141,7 @@ LibreForecast is free to use, but it is not open source. See the [License](LICEN
 
 ## Contact
 
-Found a bug, have an idea to make the app better, or want something added in a future update? Message me on **[Telegram](https://t.me/hachi0427)** or **[Facebook](https://web.facebook.com/chris.benedict.00)**.
+Found a bug, have an idea to make the app better, or want something added in a future update? Message me on **[Telegram](https://t.me/hachi0427)**.
 
 ## Support
 

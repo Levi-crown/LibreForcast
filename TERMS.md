@@ -60,5 +60,4 @@ If these terms change, we'll update the date at the top and publish the new vers
 ## 12. Contact
 
 - Telegram: [t.me/hachi0427](https://t.me/hachi0427)
-- Facebook: [facebook.com/chris.benedict.00](https://web.facebook.com/chris.benedict.00)
 - GitHub: [github.com/Levi-crown/LibreForcast](https://github.com/Levi-crown/LibreForcast)
