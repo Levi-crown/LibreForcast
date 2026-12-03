@@ -39,6 +39,14 @@
     <td align="center"><sub>Open a storm</sub></td>
     <td align="center"><sub>Pull up the forecast</sub></td>
   </tr>
+  <tr>
+    <td align="center"><img src="assets/tour/near-you.webp" width="190" alt="A heads-up as Invest 92W comes within 150 km of Cebu City: be ready to evacuate, listen for barangay announcements, with Evacuation centers and Call 911 buttons"></td>
+    <td align="center"><img src="assets/tour/evacuation.webp" width="190" alt="Tapping the evacuation button: the nearest evacuation centers around Manila open, each with its distance and a Route button"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Storm near you</sub></td>
+    <td align="center"><sub>Find an evacuation center</sub></td>
+  </tr>
 </table>
 
 <details>
@@ -95,9 +103,11 @@ There is no account to make. No sign-in, no email, no password. Your settings an
 - **Invests too.** Every tropical system in the world is on the map, from the first "invest" (an area being watched) until it becomes a typhoon. When forecast models have a track for it, you see that too.
 - **Always current.** While the app is open it checks for new storm advisories every 5 minutes, so a new invest or a new position shows up without you doing anything.
 - **Storm summary.** A short summary of what a storm means for your place: no threat, may bring rain or wind, or prepare now, plus when it passes closest, whether it will get stronger, and the chance it enters PAR. It updates with every advisory.
+- **Storm near you.** When a typhoon or cyclone comes close to where you are, a heads-up tells you how far it is, which way it is moving and what to do: be ready, prepare to evacuate, or go to the evacuation center when your barangay (or local authorities outside the Philippines) orders it. It names your nearest evacuation center and has Evacuation centers and Call 911 buttons. Each level comes once per storm, and again only if it gets worse.
+- **Evacuation centers.** The nearest evacuation centers anywhere in the world, from OpenStreetMap, with the distance and a route to each one.
 - **Rain soon?** "Rain likely from 9:45 PM" for where you are, in 15-minute steps.
 - **Weather heads-ups.** A notification before rain starts where you are, and before thunderstorms, strong gusts, or dangerous heat or cold. No spam: one at a time, a break between them, and none at night except for severe weather.
-- **Follow my location.** Turn it on in Settings and the heads-ups follow you when you travel. It checks your location about every 30 minutes, using little battery.
+- **Follow my location.** Turn it on in Settings and the heads-ups and storm advice follow you when you travel, even to another country. When you have moved about 3 km it updates within minutes, using little battery: no GPS kept on.
 - **Alerts.** Typhoon alerts for the ocean basins you pick. Turn any of them off in Settings.
 
 **Your way**
@@ -112,11 +122,7 @@ Get the newest version from **[Releases](https://github.com/Levi-crown/LibreForc
 > [!IMPORTANT]
 > **Make sure you download the latest version.** Pick the release marked **Latest**, not an older one. Older versions miss fixes and new features, and the free weather services the app uses can change, so an old version may stop showing some maps.
 
-| File | Pick this if |
-| :--- | :--- |
-| `LibreForecast-x.x.x-arm64-v8a.apk` | You have a phone from the last few years. Most people need this one. |
-| `LibreForecast-x.x.x-armeabi-v7a.apk` | You have an older phone. |
-| `LibreForecast-x.x.x-universal.apk` | You're not sure which one. It works on every phone but is a bigger download. |
+Download `LibreForecast-x.x.x-android.apk`. It is one file that works on every Android phone. If you already have the app, you can also update it in Settings, then App update.
 
 > [!WARNING]
 > **Not an official warning service.** Always follow PAGASA and your local authorities during storms and emergencies.
@@ -131,6 +137,7 @@ Get the newest version from **[Releases](https://github.com/Levi-crown/LibreForc
 | Typhoons and invests | [US Navy NRL](https://www.nrlmry.navy.mil) and JTWC, model tracks from [UCAR](https://hurricanes.ral.ucar.edu), and [GDACS](https://www.gdacs.org) (UN and European Commission) |
 | Base map | © [Esri](https://www.esri.com) World Gray Canvas |
 | Town names | [BigDataCloud](https://www.bigdatacloud.com) |
+| Evacuation centers | © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors (ODbL), routes by [FOSSGIS](https://fossgis.de) |
 | Map engine | [MapLibre GL JS](https://maplibre.org) (BSD-3-Clause) |
 
 Built with Flutter, Dart and Kotlin.
