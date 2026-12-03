@@ -11,16 +11,36 @@
 
 <table>
   <tr>
+    <td align="center"><img src="assets/screenshots/splash.jpg" width="190" alt="The splash screen: the LibreForecast logo over the Earth at night with a typhoon"></td>
     <td align="center"><img src="assets/screenshots/map.jpg" width="190" alt="The map with moving wind over the Philippines, the PAR boundary, two invests and today's weather for Manila"></td>
     <td align="center"><img src="assets/screenshots/satellite.jpg" width="190" alt="Live satellite cloud tops over Asia with storm clouds over Mindanao"></td>
-    <td align="center"><img src="assets/screenshots/storm.jpg" width="190" alt="Invest 90S with its storm summary: no direct threat to Manila for now, 3,415 km southwest"></td>
-    <td align="center"><img src="assets/screenshots/forecast.jpg" width="190" alt="Today's weather, the next 24 hours and the next 7 days"></td>
+    <td align="center"><img src="assets/screenshots/radar.jpg" width="190" alt="Rain radar over the Philippines on a true-colour Earth"></td>
   </tr>
   <tr>
+    <td align="center"><sub>Opening the app</sub></td>
     <td align="center"><sub>Wind and the PAR boundary</sub></td>
     <td align="center"><sub>Live satellite</sub></td>
+    <td align="center"><sub>Rain radar</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/screenshots/temperature.jpg" width="190" alt="The temperature map with its colour legend and the timeline"></td>
+    <td align="center"><img src="assets/screenshots/storm.jpg" width="190" alt="Invest 90S with its storm summary: no direct threat to Manila for now, 3,415 km southwest"></td>
+    <td align="center"><img src="assets/screenshots/forecast.jpg" width="190" alt="Today's weather, the next 24 hours and the next 7 days"></td>
+    <td align="center"><img src="assets/screenshots/settings.jpg" width="190" alt="Settings: units, map time, animation speed, notifications and Follow my location"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Temperature</sub></td>
     <td align="center"><sub>Storm summary</sub></td>
     <td align="center"><sub>Your forecast</sub></td>
+    <td align="center"><sub>Settings</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/screenshots/alerts.jpg" width="190" alt="Typhoon alerts for each ocean basin, and App update"></td>
+    <td align="center"><img src="assets/screenshots/about.jpg" width="190" alt="The About screen"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Alerts and updates</sub></td>
+    <td align="center"><sub>About</sub></td>
   </tr>
 </table>
 
@@ -48,33 +68,6 @@
     <td align="center"><sub>Find an evacuation center</sub></td>
   </tr>
 </table>
-
-<details>
-<summary><b>More screenshots</b></summary>
-<br>
-<table>
-  <tr>
-    <td align="center"><img src="assets/screenshots/splash.jpg" width="190" alt="The splash screen: the LibreForecast logo over the Earth at night with a typhoon"></td>
-    <td align="center"><img src="assets/screenshots/radar.jpg" width="190" alt="Rain radar over the Philippines on a true-colour Earth"></td>
-    <td align="center"><img src="assets/screenshots/temperature.jpg" width="190" alt="The temperature map with its colour legend and the timeline"></td>
-  </tr>
-  <tr>
-    <td align="center"><sub>Splash</sub></td>
-    <td align="center"><sub>Rain radar</sub></td>
-    <td align="center"><sub>Temperature</sub></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="assets/screenshots/settings.jpg" width="190" alt="Settings: units, map time, animation speed, notifications and Follow my location"></td>
-    <td align="center"><img src="assets/screenshots/alerts.jpg" width="190" alt="Typhoon alerts for each ocean basin, and App update showing version 1.1.1"></td>
-    <td align="center"><img src="assets/screenshots/about.jpg" width="190" alt="The About screen for version 1.1.1"></td>
-  </tr>
-  <tr>
-    <td align="center"><sub>Settings</sub></td>
-    <td align="center"><sub>Alerts and updates</sub></td>
-    <td align="center"><sub>About</sub></td>
-  </tr>
-</table>
-</details>
 
 ## About
 
