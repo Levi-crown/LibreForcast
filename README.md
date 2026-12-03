@@ -62,10 +62,14 @@
   <tr>
     <td align="center"><img src="assets/tour/near-you.webp" width="190" alt="A heads-up as Invest 92W comes within 150 km of Cebu City: be ready to evacuate, listen for barangay announcements, with Evacuation centers and Call 911 buttons"></td>
     <td align="center"><img src="assets/tour/evacuation.webp" width="190" alt="Tapping the evacuation button: the nearest evacuation centers around Manila open, each with its distance and a Route button"></td>
+    <td align="center"><img src="assets/tour/route.webp" width="190" alt="Tapping Route on Mandaluyong Elementary School: the walking route is drawn on the map, 1 h 20 min on foot or 11 min by car, with Start navigation in Maps"></td>
+    <td align="center"><img src="assets/tour/storm-list.webp" width="190" alt="Tapping the storm button: a short list of the four active systems drops down, and tapping Tropical Storm Five flies the map to it and opens its summary"></td>
   </tr>
   <tr>
     <td align="center"><sub>Storm near you</sub></td>
     <td align="center"><sub>Find an evacuation center</sub></td>
+    <td align="center"><sub>Get a route there</sub></td>
+    <td align="center"><sub>Every active storm</sub></td>
   </tr>
 </table>
 
