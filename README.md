@@ -75,69 +75,83 @@
 
 ## About
 
-LibreForecast is a free weather app for Android. It opens straight to a 3D globe with live satellite pictures, rain radar, and forecast maps for the next 48 hours. Pull up from the map to see today's weather, the next 24 hours and the next 7 days.
+LibreForecast is a free weather app for Android. It opens on a 3D globe with live satellite pictures, rain radar and forecast maps for the next 48 hours. Pull up from the bottom of the map for today's weather, the next 24 hours and the next 7 days.
 
-It was made in the Philippines, so it has a typhoon tracker with PAGASA categories and the PAR boundary. But it isn't only for the Philippines. The maps and the forecast work anywhere in the world.
+I made it in the Philippines, so it tracks typhoons with PAGASA categories and shows the PAR boundary. The maps and forecasts work anywhere in the world, though.
 
-There is no account to make. No sign-in, no email, no password. Your settings and the places you look up stay on your phone, and there is no LibreForecast server that keeps a copy. No ads and no analytics.
+You don't make an account, and you never type an email or a password. Your settings and the places you look up stay on your phone. There is no LibreForecast server keeping a copy, and the app has no ads or analytics.
 
 ## What it can do
 
-**On the map**
+### On the map
 
-- **3D globe.** The map is a globe you can spin and zoom. It opens the moment you start the app.
-- **Live satellite.** Cloud pictures from the Himawari and GOES satellites for the last 3 hours, plus a sharp daily true-colour view of the whole Earth.
-- **Rain radar.** Where it's raining right now, with the last 2 hours to play back.
-- **Forecast maps.** Rain, wind, temperature, humidity and air pressure for the next 48 hours. Every layer has a colour legend.
-- **Overlays.** Moving wind over any layer, fires and heat spots, day and night, place names and borders, and a grid with coordinates.
-- **Timeline.** Drag the hours under the needle, or press play, to move through the forecast, the radar or the satellite pictures. "Now" brings you back.
-- **Tap anywhere.** See the weather at any spot on the map, and use it as your location if you want.
-- **Measure.** Measure distance and area right on the map.
+- A 3D globe you can spin and zoom, open the moment the app starts.
+- Live cloud pictures from the Himawari and GOES satellites for the last 3 hours, and a sharp true-colour view of the whole Earth from the day before.
+- Rain radar for right now, with the last 2 hours to play back.
+- Forecast maps of rain, wind, temperature, humidity and air pressure for the next 48 hours, each with its own colour legend.
+- Overlays you can switch on over any map: moving wind, fires and heat spots, day and night, place names and borders, and a grid with coordinates.
+- A timeline under the map. Drag the hours or press play to move through the forecast, the radar or the satellite pictures, and tap Now to come back.
+- Tap any spot to see its weather, and use it as your location if you like.
+- Distance and area measuring right on the map.
 
-**Storms and alerts**
+### Storms and alerts
 
-- **Typhoon tracker.** Where a storm has been and where it's going, its cone of uncertainty, the PAR boundary, PAGASA categories, and how far it is from you.
-- **Invests too.** Every tropical system in the world is on the map, from the first "invest" (an area being watched) until it becomes a typhoon. When forecast models have a track for it, you see that too.
-- **Always current.** While the app is open it checks for new storm advisories every 5 minutes, so a new invest or a new position shows up without you doing anything.
-- **Storm summary.** A short summary of what a storm means for your place: no threat, may bring rain or wind, or prepare now, plus when it passes closest, whether it will get stronger, and the chance it enters PAR. It updates with every advisory.
-- **Storm near you.** When a typhoon or cyclone comes close to where you are, a heads-up tells you how far it is, which way it is moving and what to do: be ready, prepare to evacuate, or go to the evacuation center when your barangay (or local authorities outside the Philippines) orders it. It is a warning only: it names your nearest evacuation center and has an Evacuation centers button. Each level comes once per storm, and again only if it gets worse.
-- **Evacuation centers.** The nearest evacuation centers anywhere in the world, from OpenStreetMap, with the distance and a route to each one.
-- **Rain soon?** "Rain likely from 9:45 PM" for where you are, in 15-minute steps.
-- **Weather heads-ups.** A notification before rain starts where you are, and before thunderstorms, strong gusts, or dangerous heat or cold. No spam: one at a time, a break between them, and none at night except for severe weather.
-- **Follow my location.** Turn it on in Settings and the heads-ups and storm advice follow you when you travel, even to another country. When you have moved about 3 km it updates within minutes, using little battery: no GPS kept on.
-- **Alerts.** Typhoon alerts for the ocean basins you pick. Turn any of them off in Settings.
+- Every typhoon, tropical storm and invest in the world, with where it has been, where it is going, its cone of uncertainty and how far it is from you. An invest is an area forecasters are watching; it shows up as soon as they start tracking it.
+- One button at the top of the map lists every active storm. Tap one and the map flies to it.
+- New storm advisories load every 5 minutes while the app is open.
+- A short summary for each storm says what it means for your place: no threat, may bring rain or wind, or prepare now. It also says when the storm passes closest, whether it will get stronger, and the chance it enters PAR.
+- When a typhoon or cyclone comes close to you, you get a heads-up with its distance, the way it is moving and what to do: be ready, prepare to evacuate, or go to the evacuation center when your barangay (or local authorities outside the Philippines) orders it. It names your nearest evacuation center. You get each level once per storm, and again only if things get worse.
+- The nearest evacuation centers anywhere in the world, from OpenStreetMap, with the walking route, walking and driving times, and a button to start navigation in Maps.
+- "Rain likely from 9:45 PM" for where you are, in 15-minute steps.
+- A notification before rain starts, and before thunderstorms, strong gusts, or dangerous heat or cold. You get one at a time with a break in between, and none at night unless the weather is severe.
+- With Follow my location on, the heads-ups follow you when you travel, even to another country. Once you have moved about 3 km they update within minutes, without keeping GPS on.
+- Typhoon alerts for the ocean basins you pick in Settings.
 
-**Your way**
+### Settings
 
-- **Units.** °C or °F. Wind in km/h, m/s, mph, knots or Beaufort. Pressure in hPa, mmHg or inHg. Distance in km, miles or nautical miles. 12 or 24 hours, local time or UTC.
-- **Updates in the app.** Settings tells you when a new version is out, downloads it and opens the installer.
+- °C or °F. Wind in km/h, m/s, mph, knots or Beaufort. Pressure in hPa, mmHg or inHg. Distance in km, miles or nautical miles. 12 or 24 hours, local time or UTC.
+- Settings tells you when a new version is out, downloads it and opens the installer.
 
 ## Download
 
 Get the newest version from **[Releases](https://github.com/Levi-crown/LibreForcast/releases/latest)**.
 
 > [!IMPORTANT]
-> **Make sure you download the latest version.** Pick the release marked **Latest**, not an older one. Older versions miss fixes and new features, and the free weather services the app uses can change, so an old version may stop showing some maps.
+> Download the release marked **Latest**. Older versions miss fixes, and the free weather services the app uses can change, so an old version may stop showing some maps.
 
-Download `LibreForecast-x.x.x-android.apk`. It is one file that works on every Android phone. If you already have the app, you can also update it in Settings, then App update.
+Download `LibreForecast-x.x.x-android.apk`. One file works on every Android phone. If you already have the app, you can update it from Settings, then App update.
 
 > [!WARNING]
-> **Not an official warning service.** Always follow PAGASA and your local authorities during storms and emergencies.
+> LibreForecast is not an official warning service. During storms and emergencies, follow PAGASA and your local authorities.
+
+## Built with
+
+<p>
+  <a href="https://flutter.dev"><img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter"></a>
+  <a href="https://dart.dev"><img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart"></a>
+  <a href="https://kotlinlang.org"><img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin"></a>
+  <a href="https://developer.android.com"><img src="https://img.shields.io/badge/Android-34A853?style=for-the-badge&logo=android&logoColor=white" alt="Android"></a>
+  <a href="https://maplibre.org"><img src="https://img.shields.io/badge/MapLibre_GL_JS-396CB2?style=for-the-badge&logo=maplibre&logoColor=white" alt="MapLibre GL JS"></a>
+</p>
+
+The app is written in Flutter and Dart. The notifications, background storm checks and in-app updates run in Kotlin on Android. The 3D globe is MapLibre GL JS inside a WebView, and the opening storm animation is a GPU shader.
 
 ## Credits
 
-| Data | Source |
-| :--- | :--- |
-| Forecast and place search | [Open-Meteo.com](https://open-meteo.com) (CC BY 4.0) |
-| Satellite and fires | [NASA GIBS](https://www.earthdata.nasa.gov/engage/open-data-services-software/earthdata-developer-portal/gibs-api), from Himawari, GOES and NOAA-20 VIIRS |
-| Rain radar | [RainViewer](https://www.rainviewer.com) |
-| Typhoons and invests | [US Navy NRL](https://www.nrlmry.navy.mil) and JTWC, model tracks from [UCAR](https://hurricanes.ral.ucar.edu), and [GDACS](https://www.gdacs.org) (UN and European Commission) |
-| Base map | © [Esri](https://www.esri.com) World Gray Canvas |
-| Town names | [BigDataCloud](https://www.bigdatacloud.com) |
-| Evacuation centers | © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors (ODbL), routes by [FOSSGIS](https://fossgis.de) |
-| Map engine | [MapLibre GL JS](https://maplibre.org) (BSD-3-Clause) |
+The weather, storm and map data come from free public services.
 
-Built with Flutter, Dart and Kotlin.
+| | Data | Source |
+| :---: | :--- | :--- |
+| 🌦️ | Forecast and place search | [Open-Meteo.com](https://open-meteo.com) · CC BY 4.0 |
+| 🛰️ | Satellite and fires | [NASA GIBS](https://www.earthdata.nasa.gov/engage/open-data-services-software/earthdata-developer-portal/gibs-api) and FIRMS, from Himawari, GOES and NOAA-20 VIIRS |
+| 🌧️ | Rain radar | [RainViewer](https://www.rainviewer.com) |
+| 🌀 | Typhoons and invests | [US Navy NRL](https://www.nrlmry.navy.mil) and JTWC, model tracks from [UCAR](https://hurricanes.ral.ucar.edu), alerts from [GDACS](https://www.gdacs.org) (UN and European Commission) |
+| 🗺️ | Satellite base map | © [Esri](https://www.esri.com), Maxar, Earthstar Geographics |
+| 📍 | Town names | [BigDataCloud](https://www.bigdatacloud.com) |
+| 🏫 | Evacuation centers | © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors · ODbL |
+| 🚶 | Walking and driving routes | [FOSSGIS](https://fossgis.de) routing servers |
+| 🧭 | Country borders | [Natural Earth](https://www.naturalearthdata.com) |
+| 🌐 | Map engine | [MapLibre GL JS](https://maplibre.org) · BSD-3-Clause |
 
 ## Legal
 
@@ -145,11 +159,13 @@ LibreForecast is free to use, but it is not open source. See the [License](LICEN
 
 ## Contact
 
-Found a bug, have an idea to make the app better, or want something added in a future update? Message me on **[Telegram](https://t.me/levicrown)**.
+Found a bug, or want something added in a future update? Message me on Telegram.
+
+<a href="https://t.me/levicrown"><img src="https://img.shields.io/badge/Telegram-@levicrown-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Message @levicrown on Telegram"></a>
 
 ## Support
 
-LibreForecast is free and has no ads. If it helps you, you can support it with a coffee.
+LibreForecast is free and has no ads. If it helps you, you can buy me a coffee.
 
 <a href="https://buymeacoffee.com/LevNotFound"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="44" alt="Buy me a coffee"></a>
 
